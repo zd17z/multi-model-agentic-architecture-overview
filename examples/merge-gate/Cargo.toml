@@ -1,0 +1,10 @@
+[package]
+name = "merge_gate"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.82"
+description = "Deterministic merge gate for parallel coding agents (synthetic example)"
+license = "MIT"
+publish = false
+
+[dependencies]

@@ -44,3 +44,18 @@ I run up to 10 AI agents at once, and none of them gets to grade its own work.
 Python standard library · SQLite FTS5 · Git worktrees and hooks · MCP · GitHub Actions
 
 Ideas borrowed and credited in the source: the "make the codebase and its checks trustworthy, verify everything, then add agents" approach, and [ICM-Architect](https://github.com/RinDig/icm-architect)'s folder-as-architecture method.
+
+## Try it: the merge gate in Rust
+
+[`examples/merge-gate`](examples/merge-gate) is a self-contained Rust model of the gate's decision rules on synthetic data: verifier verdict, file-scope bounds, the banned-pattern ratchet and trust limits. No model is involved, so the same change always gets the same verdict.
+
+```text
+$ cargo run
+T-012 — worker stays inside the card
+  MERGE
+
+T-012 — worker edits a file it was not given
+  REJECT: bounds: src/billing/invoice.rs is outside T-012
+```
+
+`cargo test` runs 7 tests covering every rule. CI runs formatting, Clippy, the tests and the demo on each change.
