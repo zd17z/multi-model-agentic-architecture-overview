@@ -36,8 +36,8 @@ I run up to 10 AI agents at once, and none of them gets to grade its own work.
 - 90% better workflow efficiency
 - 227 automated tests
 - Checks cut from 4 minutes to 1 minute 15 seconds
-- 72.5% of bugs caught before release
-- 4 defective branches blocked before merge, plus 3 race-condition and buffer-overflow bugs
+- 72.5% of bugs caught before release, including race conditions and buffer overflows
+- 4 defective branches blocked before merge
 
 ## Built on
 
