@@ -30,7 +30,13 @@ flowchart LR
 
 ## Results
 
-18 consecutive verified changes with zero reverts, four defective branches blocked before merge, and three race-condition or buffer-overflow defects identified.
+I run up to 10 AI agents at once, and none of them gets to grade its own work.
+
+- 44 releases in 9 days (14 on the busiest day), 0 rollbacks
+- 90% better workflow efficiency
+- 227 automated tests
+- Checks cut from 4 minutes to 1 minute 15 seconds
+- 4 defective branches blocked before merge
 
 ## Built on
 
